@@ -1,4 +1,3 @@
-GNU nano 4.7                                                               main.c
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
