@@ -3,6 +3,7 @@
 #include <string.h>
 #include <unistd.h>
 #include <libgen.h>
+#include <time.h>
 #define COUNT_RANDOM_NUMS 100
 #define MAX_LEN_TEXT_OF_RAND_NUM COUNT_RANDOM_NUMS*2*2+1
 #define BUF_SIZE 1024*4
@@ -14,7 +15,7 @@ int main() {
 		perror("p2open");
 		return 1;
 	}
-	srand(25216);
+	srand(time(NULL));
 
 	for (int i = 0; i < COUNT_RANDOM_NUMS; i++) {
 		fprintf(pipe_to_child[0], "%d\n", rand() % 100);
