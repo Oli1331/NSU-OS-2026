@@ -11,10 +11,10 @@
 
 
 int main() {
-	if(setlocale(LC_ALL, "ru_RU.KOI8-R") == NULL) {
-        perror("ошибка установки локали");
-        return 1;
-    }
+	// if(setlocale(LC_ALL, "ru_RU.KOI8-R") == NULL) {
+    //     perror("ошибка установки локали");
+    //     return 1;
+    // }
 	char path_to_socket[] = "/tmp/socketLab30";
 	int fd;
 	if ((fd = socket(AF_UNIX, SOCK_STREAM, 0)) == -1) {

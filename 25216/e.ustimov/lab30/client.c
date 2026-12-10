@@ -11,10 +11,10 @@
 
 int main(int argc, char** argv) {
 	
-	if(setlocale(LC_ALL, "ru_RU.KOI8-R") == NULL) {
-        perror("ошибка установки локали");
-        return 1;
-    }
+	// if(setlocale(LC_ALL, "ru_RU.KOI8-R") == NULL) {
+    //     perror("ошибка установки локали");
+    //     return 1;
+    // }
 
 	if (argc >= 2) {
 		FILE* text = fopen(argv[1], "r");
