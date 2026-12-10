@@ -40,7 +40,7 @@ int main() {
 		return 1;
 	}
 
-	int buf[BUF_SIZE];
+	unsigned char buf[BUF_SIZE];
 	ssize_t n;
 
 	while ((n = read(client_fd, buf, BUF_SIZE)) > 0) {

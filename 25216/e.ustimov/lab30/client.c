@@ -41,10 +41,10 @@ int main(int argc, char** argv) {
 		return 1;
 	}
 
-	int c;
+	unsigned char c;
 
     while ((c= getchar()) != EOF) {
-        write(fd, &c, sizeof(int));
+        write(fd, &c, sizeof(unsigned char));
     }
 	
 
